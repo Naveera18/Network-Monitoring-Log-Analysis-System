@@ -1,0 +1,30 @@
+build/
+
+*.exe
+
+*.o
+
+*.obj
+
+*.out
+
+*.log
+
+reports/*.csv
+
+reports/*.txt
+
+.vscode/
+
+.idea/
+
+# Demo outputs and packaged artifacts
+demo outputs/
+*.zip
+
+# CMake artifacts
+CMakeFiles/
+CMakeCache.txt
+Makefile
+build/
+bin/
