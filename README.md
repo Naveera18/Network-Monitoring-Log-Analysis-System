@@ -68,20 +68,6 @@ Log_Parser_Analyzer/
 - C++17 compiler (GCC 9+, Clang 10+, or MSVC 2019+)
 - CMake 3.10+ (or use g++ directly — see below)
 
-### Build with CMake
-
-```bash
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --config Release -- -j$(nproc)
-```
-
-On Windows (PowerShell):
-
-```powershell
-cmake -S . -B build
-cmake --build build --config Release
-```
-
 ### Build with g++ directly
 
 ```bash
